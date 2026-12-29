@@ -51,6 +51,6 @@ https://github.com/efimsaenko/codex-immersion
 
 У меня настроены [четыре регулярных задания](AUTOMATIONS.md). Каждый час сверяются задачи в ChatGPT и Obsidian, ежедневно обновляется дневник шагов, по понедельникам приходят итоги тренировок и подборка GitHub по Rust и AI Engineering. Остальные идеи выше можно попробовать отдельно.
 
-[**Словарик**](https://slovarik-daily.pristineankle67.chatgpt.site/) — мой тренажёр английского. [**Авито**](avito/README.md) — облегчённый локальный разбор своей выгрузки для друзей.
+[**Словарик**](https://slovarik-daily.pristineankle67.chatgpt.site/) — мой тренажёр английского. [**Авито**](avito/README.md) — облегчённый локальный разбор своей выгрузки для друзей. · [Как собрать объявления в Chrome и сравнить их в Codex](AV1T0.md)
 
 [15 советов про Dot](DOT.md) · [Голосовой ввод](EXAMPLES.md#voice) · [Подключения](setup/CONNECTIONS.md) · [Настройка компьютера](setup/COMPUTER.md)
