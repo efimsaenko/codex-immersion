@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="48" viewBox="0 0 204 48" role="img" aria-label="Начать настройку">
+  <style>
+    rect{fill:#006b0e} text{fill:#fff} path{stroke:#fff}
+    @media(prefers-color-scheme:dark){rect{fill:#2fbf50}text{fill:#04140a}path{stroke:#04140a}}
+  </style>
+  <rect width="204" height="48" rx="24"/>
+  <path transform="translate(17 14)" d="M2 10h16m-7-7 7 7-7 7" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="46" y="29.5" font-family="Arial, sans-serif" font-weight="bold" font-size="15">Начать настройку</text>
+</svg>

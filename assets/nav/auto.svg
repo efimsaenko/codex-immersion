@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="48" viewBox="0 0 230 48" role="img" aria-label="Выбрать расписание">
+  <style>
+    rect{fill:#e8f7e8} text{fill:#006b0e} path{stroke:#006b0e}
+    @media(prefers-color-scheme:dark){rect{fill:#203c29}text{fill:#99f5ac}path{stroke:#99f5ac}}
+  </style>
+  <rect width="230" height="48" rx="24"/>
+  <path transform="translate(17 14)" d="M10 1a9 9 0 1 0 .01 0M10 5v5l4 2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="46" y="29.5" font-family="Arial, sans-serif" font-weight="bold" font-size="15">Выбрать расписание</text>
+</svg>

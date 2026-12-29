@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="202" height="48" viewBox="0 0 202 48" role="img" aria-label="Открыть ChatGPT">
+  <style>
+    rect{fill:#e8f7e8} text{fill:#006b0e} path{stroke:#006b0e}
+    @media(prefers-color-scheme:dark){rect{fill:#203c29}text{fill:#99f5ac}path{stroke:#99f5ac}}
+  </style>
+  <rect width="202" height="48" rx="24"/>
+  <path transform="translate(17 14)" d="M6 16l-4 3 1-6A8 8 0 1 1 6 16Z" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="46" y="29.5" font-family="Arial, sans-serif" font-weight="bold" font-size="15">Открыть ChatGPT</text>
+</svg>
