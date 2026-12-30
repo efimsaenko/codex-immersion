@@ -1,0 +1,11 @@
+date;account;operation_id;merchant;amount;currency;status;type
+2020-04-02;A;a1;McDonalds;-320;RUB;posted;purchase
+2020-06-05;B;b1;Макдоналдс;-410;RUB;posted;purchase
+2021-08-03;A;a2;MCDONALD'S;-475;RUB;posted;purchase
+2021-08-03;A;a2;MCDONALD'S;-475;RUB;posted;purchase
+2021-08-03;A;a3;MCDONALD'S;-475;RUB;posted;purchase
+2021-08-04;A;a4;MCDONALD'S;100;RUB;posted;refund
+2021-09-10;B;b2;Максимум;-890;RUB;posted;purchase
+2021-10-11;B;b3;Макдоналдс;-350;RUB;cancelled;purchase
+2021-11-02;A;a5;Свой счёт;-5000;RUB;posted;transfer
+2023-02-05;B;b4;Вкусно — и точка;-620;RUB;posted;purchase
